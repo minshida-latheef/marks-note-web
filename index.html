@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarkNote | Live Markdown Previewer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MarkNote</h1>
+    <div class="actions">
+      <button id="clear-btn" class="secondary">Clear</button>
+      <button id="copy-html-btn" class="primary">Copy HTML</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="pane">
+      <div class="pane-header">Markdown</div>
+      <textarea id="editor" spellcheck="false"></textarea>
+    </section>
+
+    <section class="pane">
+      <div class="pane-header">Preview</div>
+      <div id="preview" class="preview"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
